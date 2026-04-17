@@ -1,0 +1,6 @@
+order_id,customer_name,region,product,quantity,price,revenue,load_source
+1,John,East,Laptop,1,1200,1200,AWS S3 Simulation
+2,Sarah,West,Phone,2,800,1600,AWS S3 Simulation
+3,Mike,North,Tablet,1,600,600,AWS S3 Simulation
+4,Emma,South,Headphones,3,150,450,AWS S3 Simulation
+5,David,East,Monitor,2,300,600,AWS S3 Simulation

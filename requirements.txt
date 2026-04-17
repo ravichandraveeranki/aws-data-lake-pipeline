@@ -1,0 +1,6 @@
+pandas
+pyspark
+boto3
+sqlalchemy
+psycopg2-binary
+apache-airflow
